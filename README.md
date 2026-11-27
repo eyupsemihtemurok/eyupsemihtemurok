@@ -2,7 +2,7 @@
 
 # Eyüp Semih Temurok
 
-### Bilgisayar Mühendisliği Öğrencisi · Yazılım Geliştirici
+### Bilgisayar Mühendisi · Yazılım Geliştirici
 
 Niğde Ömer Halisdemir Üniversitesi · İstanbul, Türkiye
 
