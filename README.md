@@ -1,55 +1,17 @@
 <div align="center">
 
-# Eyüp Semih Temurok
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5AF9,100:00D4FF&height=200&section=header&text=Ey%C3%BCp%20Semih%20Temurok&fontSize=38&fontColor=ffffff&animation=fadeIn" width="100%" alt="Eyüp Semih Temurok başlık animasyonu" />
 
-### Bilgisayar Mühendisi · Yazılım Geliştirici
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7F5AF0&center=true&vCenter=true&width=650&lines=Merhaba%2C+ben+Ey%C3%BCp+Semih+%F0%9F%91%8B;Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%B6%C4%9Frencisiyim;Fikirleri+koda+d%C3%B6n%C3%BC%C5%9Ft%C3%BCrmeyi+seviyorum;Her+g%C3%BCn+biraz+daha+iyi+kod+yaz%C4%B1yorum" alt="Animasyonlu tanıtım yazısı" />
+</a>
 
-Niğde Ömer Halisdemir Üniversitesi · İstanbul, Türkiye
+<p align="center">
+  Yazılım geliştiriyor, yeni teknolojiler öğreniyor ve fikirleri çalışan ürünlere dönüştürüyorum.
+  <br />
+  <strong>Niğde Ömer Halisdemir Üniversitesi</strong> · İstanbul, Türkiye
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Projelerim-181717?style=for-the-badge&logo=github)](https://github.com/eyupsemihtemurok?tab=repositories)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5AF9,100:00D4FF&height=3&section=footer" width="55%" alt="" />
 
 </div>
-
----
-
-## Merhaba! 👋
-
-Farklı alanlarda gerçek problemlere dokunan yazılımlar geliştiren bir bilgisayar mühendisliği öğrencisiyim. Mobil ve web uygulamalarından yapay zekâ projelerine, oyun geliştirmeye uzanan çalışmalar yapıyor; yeni teknolojileri öğrenirken uçtan uca ürün geliştirme pratiğimi ilerletiyorum.
-
-## Öne Çıkan Projeler
-
-### 📱 [KaloriTakip](https://github.com/eyupsemihtemurok/KaloriTakip)
-Kalori, egzersiz ve kilo takibini bir araya getiren mobil uygulama. Android tarafında **Kotlin ve Jetpack Compose**, API tarafında **ASP.NET Core 8 ve SQL Server** kullanıyor.
-
-### 🎓 [StajWebSayfasi](https://github.com/eyupsemihtemurok/StajWebSayfasi)
-Öğrenci staj başvurusu, staj defteri ve değerlendirme süreçlerini öğrenci, şirket, danışman ve yönetici rolleriyle yöneten full-stack platform.
-
-### 🔍 [Deep-Fake-Detection](https://github.com/eyupsemihtemurok/Deep-Fake-Detection)
-Görsel ve videolardaki deepfake içerikleri incelemeyi hedefleyen yapay zekâ destekli web uygulaması. **React, Node.js ve Express** tabanlı; özel eğitilmiş model ve Hugging Face API desteği içeriyor.
-
-### 🧠 [DuyguTespiti](https://github.com/eyupsemihtemurok/DuyguTespiti)
-**ResNet50** ile yüz ifadelerinden duygu sınıflandırması yapan, **Streamlit** arayüzlü derin öğrenme projesi.
-
-### ✉️ [Spam-Email-Detector](https://github.com/eyupsemihtemurok/Spam-Email-Detector)
-**LSTM** modeliyle spam e-postaları sınıflandıran full-stack uygulama. React arayüzü, Node.js API'si ve TensorFlow/Keras modelini bir araya getiriyor.
-
-### 🎮 [BasBall-UE5](https://github.com/eyupsemihtemurok/BasBall-UE5)
-Unreal Engine 5 ile geliştirilmiş oyun projesi.
-
-## Teknoloji Çantam
-
-**Diller:** Kotlin · C# · JavaScript · Python · Java  
-**Web ve backend:** React · Node.js · Express · ASP.NET Core  
-**Mobil:** Android · Jetpack Compose  
-**Veri ve yapay zekâ:** SQL Server · TensorFlow/Keras · PyTorch  
-**Oyun:** Unreal Engine 5
-
-## Şu An
-
-- Mobil ve full-stack uygulamalar üzerinde çalışıyorum.
-- Yapay zekâ ve makine öğrenmesi projeleri geliştiriyorum.
-- Yazılım mimarisi ve kullanıcı odaklı ürün geliştirme konularında kendimi ilerletiyorum.
-
-## İletişim
-
-Projelerime göz atmak veya birlikte üretmek için [GitHub profilimden](https://github.com/eyupsemihtemurok) bana ulaşabilirsin.
